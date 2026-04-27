@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>심플 메모장</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1><i class="fa-solid fa-note-sticky"></i> 심플 메모장</h1>
+            <p>당신의 생각을 기록하세요.</p>
+        </header>
+
+        <div class="input-section">
+            <textarea id="memo-input" placeholder="여기에 메모를 입력하세요... (Ctrl + Enter로 저장)"></textarea>
+            <button id="add-btn"><i class="fa-solid fa-plus"></i> 추가하기</button>
+        </div>
+
+        <div class="memos-container" id="memos-container">
+            <!-- Memos will be added here dynamically -->
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
